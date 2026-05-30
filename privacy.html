@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chkoba — Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="brand">CHKOBA</h1>
+  <div class="tag">Privacy Policy · Politique de confidentialité · سياسة الخصوصية</div>
+</header>
+
+<nav class="lang">
+  <a href="#fr">🇫🇷 Français</a>
+  <a href="#en">🇬🇧 English</a>
+  <a href="#ar">🇸🇦 العربية</a>
+  <a href="index.html">← Home</a>
+</nav>
+
+<main>
+
+<!-- ============ FRANÇAIS ============ -->
+<section class="lang-block" id="fr" lang="fr">
+
+<h1>Politique de confidentialité</h1>
+<p class="subtitle">En vigueur depuis le 29 mai 2026 · Application Chkoba (iOS &amp; Android)</p>
+
+<div class="note">
+Cette politique décrit clairement quelles données <strong>Chkoba</strong> collecte, pourquoi, et avec qui elles sont partagées. Nous appliquons le principe de minimisation : nous ne collectons que ce qui est nécessaire au jeu.
+</div>
+
+<h2>1. Qui sommes-nous</h2>
+<p>Chkoba est une application de jeu de cartes développée par <strong>Aymen Balghouthi</strong>, développeur indépendant. Contact : <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>.</p>
+
+<h2>2. Données que nous collectons</h2>
+
+<h3>Identifiants anonymes</h3>
+<ul>
+  <li><strong>Identifiant joueur</strong> (UUID généré localement, stocké dans le Keychain iOS / Keystore Android) — sert à te reconnaître entre les sessions et à associer ton solde de pièces, ton historique de match, et ton ELO.</li>
+  <li><strong>Identifiant publicitaire (IDFA / GAID)</strong> — uniquement si tu acceptes via le popup App Tracking Transparency (ATT) sur iOS ou le consentement Android. Utilisé par Google AdMob pour la diffusion d'annonces personnalisées.</li>
+  <li><strong>Identifiant Game Center / Play Games</strong> — si tu te connectes à Game Center (iOS) ou Google Play Games Services (Android), nous stockons leur identifiant joueur pour synchroniser ton profil multi-appareil.</li>
+  <li><strong>Token de notification push (FCM)</strong> — pour t'envoyer des rappels (bonus quotidien disponible, défi à compléter).</li>
+</ul>
+
+<h3>Profil joueur</h3>
+<ul>
+  <li>Pseudo personnalisé, emoji d'avatar, couleur thématique</li>
+  <li>Photo de profil Game Center (optionnelle, si tu te connectes)</li>
+</ul>
+
+<h3>Données de jeu</h3>
+<ul>
+  <li>Statistiques de match (parties jouées, gagnées, chkobbas réalisées, ELO)</li>
+  <li>Solde de pièces virtuelles et historique de récompenses</li>
+  <li>Série de connexion quotidienne (login streak)</li>
+  <li>Niveau de progression et défis quotidiens</li>
+  <li>Historique local des matchs récents</li>
+</ul>
+
+<h3>Achats in-app</h3>
+<ul>
+  <li>Transactions StoreKit 2 (iOS) ou Google Play Billing (Android) avec leur ID de transaction et le reçu cryptographique Apple/Google. Nous vérifions la signature côté serveur pour prévenir la fraude.</li>
+  <li>Le numéro de carte bancaire <strong>n'est jamais visible</strong> par l'application — il reste chez Apple / Google.</li>
+</ul>
+
+<h3>Données analytiques (anonymisées)</h3>
+<ul>
+  <li>Événements de jeu (lancement, fin de match, achat, ouverture d'écran) via <strong>Firebase Analytics</strong> et <strong>Firebase Crashlytics</strong></li>
+  <li>Rapports de crash avec contexte technique (modèle d'appareil, version OS)</li>
+  <li>Code pays (déduit du Locale ou de l'IP au moment de la requête serveur, jamais l'IP exacte stockée)</li>
+</ul>
+
+<h3>Publicité</h3>
+<p>L'application affiche des publicités via <strong>Google AdMob</strong> : bannière persistante, interstitiels entre les matchs, publicités récompensées (optionnelles), et publicités au lancement (App Open). Tu peux désactiver les publicités via l'achat in-app « Supprimer les pubs » ou l'abonnement VIP.</p>
+
+<h2>3. Comment nous utilisons tes données</h2>
+<table>
+  <thead><tr><th>Finalité</th><th>Données utilisées</th></tr></thead>
+  <tbody>
+    <tr><td>Faire fonctionner le jeu</td><td>Identifiant joueur, profil, statistiques, solde</td></tr>
+    <tr><td>Matchmaking multijoueur</td><td>Pseudo, identifiant joueur, ELO</td></tr>
+    <tr><td>Synchronisation multi-appareil</td><td>Identifiants iCloud / Game Center / Play Games</td></tr>
+    <tr><td>Achats in-app</td><td>Reçus de transaction</td></tr>
+    <tr><td>Détection de fraude</td><td>Signature cryptographique des reçus</td></tr>
+    <tr><td>Analytics et amélioration produit</td><td>Événements anonymisés Firebase</td></tr>
+    <tr><td>Diffusion de publicités</td><td>Identifiant publicitaire (IDFA / GAID)</td></tr>
+    <tr><td>Notifications push</td><td>Token FCM</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Tiers avec qui nous partageons</h2>
+<ul>
+  <li><strong>Apple Inc.</strong> — StoreKit, iCloud Key-Value Storage, Game Center Saved Games, Sign in with Apple. Soumis à la <a href="https://www.apple.com/legal/privacy/" target="_blank">politique Apple</a>.</li>
+  <li><strong>Google LLC</strong> — Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging (FCM), Google AdMob, Google Play Games Services (Android), Google Play Billing (Android). Soumis à la <a href="https://policies.google.com/privacy" target="_blank">politique Google</a>.</li>
+  <li><strong>Supabase</strong> — base de données PostgreSQL hébergée en Europe pour les classements, statistiques agrégées et synchronisation des transactions d'achat. <a href="https://supabase.com/privacy" target="_blank">Politique Supabase</a>.</li>
+  <li><strong>Fly.io</strong> — serveur de matchmaking multijoueur (région Paris). <a href="https://fly.io/legal/privacy-policy" target="_blank">Politique Fly.io</a>.</li>
+</ul>
+
+<p>Nous ne vendons jamais tes données personnelles.</p>
+
+<h2>5. Stockage et sécurité</h2>
+<ul>
+  <li>L'identifiant joueur et les jetons d'authentification sont stockés dans le Keychain iOS / Keystore Android chiffré.</li>
+  <li>Les communications avec nos serveurs utilisent HTTPS / WSS.</li>
+  <li>Les reçus d'achat sont vérifiés cryptographiquement contre les certificats publics d'Apple/Google.</li>
+  <li>Les données restent stockées tant que ton compte est actif. Tu peux demander leur suppression à tout moment (voir section 7).</li>
+</ul>
+
+<h2>6. Synchronisation cloud (iCloud / Google Play Saved Games)</h2>
+<p>Si tu utilises Game Center / Play Games, ton profil (nom, avatar, statistiques, solde) est sauvegardé dans ton propre espace iCloud / Drive App Data. Ces données te suivent quand tu changes d'appareil ou réinstalles l'application. Nous n'avons <strong>pas accès</strong> à ton stockage cloud Apple/Google — seul ton appareil et ton compte y accèdent.</p>
+
+<h2>7. Tes droits (RGPD / CCPA)</h2>
+<p>Tu as le droit de :</p>
+<ul>
+  <li>Accéder à tes données stockées sur nos serveurs</li>
+  <li>Rectifier des informations incorrectes</li>
+  <li>Demander la suppression de ton compte et de ses données associées</li>
+  <li>Récupérer une copie de tes données dans un format portable</li>
+  <li>Retirer ton consentement à la publicité personnalisée (via les Réglages iOS / Android)</li>
+  <li>Désactiver Firebase Analytics (via Réglages → Confidentialité dans l'application, si l'option est disponible dans ta version)</li>
+</ul>
+<p>Pour exercer ces droits, écris-nous à <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>. Nous répondrons sous 30 jours.</p>
+
+<h2>8. Mineurs</h2>
+<p>Chkoba est destinée aux personnes âgées de <strong>12 ans et plus</strong> (en raison de la présence de publicités fréquentes). Nous ne collectons pas sciemment de données d'enfants de moins de 13 ans. Si tu es parent et penses que ton enfant nous a fourni des données, contacte-nous immédiatement.</p>
+
+<h2>9. Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique. La date « En vigueur depuis » en haut de cette page indique la dernière révision. Les changements importants seront annoncés dans l'application ou par notification.</p>
+
+<div class="contact">
+  <strong>Contact</strong><br>
+  Aymen Balghouthi — Développeur indépendant<br>
+  Email : <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>
+</div>
+
+</section>
+
+<!-- ============ ENGLISH ============ -->
+<section class="lang-block" id="en" lang="en">
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Effective May 29, 2026 · Chkoba app (iOS &amp; Android)</p>
+
+<div class="note">
+This policy explains clearly which data <strong>Chkoba</strong> collects, why, and with whom it is shared. We follow the principle of data minimization: we collect only what's needed to make the game work.
+</div>
+
+<h2>1. Who we are</h2>
+<p>Chkoba is a card game app developed by <strong>Aymen Balghouthi</strong>, independent developer. Contact: <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>.</p>
+
+<h2>2. Data we collect</h2>
+
+<h3>Anonymous identifiers</h3>
+<ul>
+  <li><strong>Player ID</strong> (UUID generated locally, stored in iOS Keychain / Android Keystore) — used to recognize you across sessions and link your coin balance, match history, and ELO.</li>
+  <li><strong>Advertising ID (IDFA / GAID)</strong> — only if you allow it via App Tracking Transparency (iOS) or Android consent. Used by Google AdMob for personalized ads.</li>
+  <li><strong>Game Center / Play Games ID</strong> — if you sign in to Game Center (iOS) or Google Play Games Services (Android), we store their player identifier for multi-device sync.</li>
+  <li><strong>Push notification token (FCM)</strong> — to send you in-game reminders (daily bonus ready, challenge to complete).</li>
+</ul>
+
+<h3>Player profile</h3>
+<ul>
+  <li>Custom nickname, avatar emoji, theme color</li>
+  <li>Game Center profile photo (optional, if you sign in)</li>
+</ul>
+
+<h3>Gameplay data</h3>
+<ul>
+  <li>Match statistics (games played/won, chkobbas scored, ELO rating)</li>
+  <li>Virtual coin balance and reward history</li>
+  <li>Daily login streak</li>
+  <li>Progression level and daily challenges</li>
+  <li>Local recent match history</li>
+</ul>
+
+<h3>In-app purchases</h3>
+<ul>
+  <li>StoreKit 2 (iOS) / Google Play Billing (Android) transactions including transaction ID and Apple/Google cryptographic receipt. We verify the signature server-side to prevent fraud.</li>
+  <li>Your credit card number is <strong>never visible</strong> to the app — it stays with Apple / Google.</li>
+</ul>
+
+<h3>Anonymized analytics</h3>
+<ul>
+  <li>Game events (launch, match end, purchase, screen view) via <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong></li>
+  <li>Crash reports with technical context (device model, OS version)</li>
+  <li>Country code (derived from Locale or server-side IP at request time, never the exact IP stored)</li>
+</ul>
+
+<h3>Advertising</h3>
+<p>The app shows ads via <strong>Google AdMob</strong>: persistent banner, interstitials between matches, optional rewarded ads, and launch (App Open) ads. You can disable ads via the in-app purchase « Remove Ads » or the VIP subscription.</p>
+
+<h2>3. How we use your data</h2>
+<table>
+  <thead><tr><th>Purpose</th><th>Data used</th></tr></thead>
+  <tbody>
+    <tr><td>Run the game</td><td>Player ID, profile, statistics, balance</td></tr>
+    <tr><td>Multiplayer matchmaking</td><td>Nickname, player ID, ELO</td></tr>
+    <tr><td>Multi-device synchronization</td><td>iCloud / Game Center / Play Games IDs</td></tr>
+    <tr><td>In-app purchases</td><td>Transaction receipts</td></tr>
+    <tr><td>Fraud detection</td><td>Cryptographic receipt signature</td></tr>
+    <tr><td>Analytics and product improvement</td><td>Anonymized Firebase events</td></tr>
+    <tr><td>Ad serving</td><td>Advertising ID (IDFA / GAID)</td></tr>
+    <tr><td>Push notifications</td><td>FCM token</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Third parties we share with</h2>
+<ul>
+  <li><strong>Apple Inc.</strong> — StoreKit, iCloud Key-Value Storage, Game Center Saved Games, Sign in with Apple. Subject to <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's policy</a>.</li>
+  <li><strong>Google LLC</strong> — Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging (FCM), Google AdMob, Google Play Games Services (Android), Google Play Billing (Android). Subject to <a href="https://policies.google.com/privacy" target="_blank">Google's policy</a>.</li>
+  <li><strong>Supabase</strong> — PostgreSQL database hosted in Europe for leaderboards, aggregated statistics, and purchase transaction sync. <a href="https://supabase.com/privacy" target="_blank">Supabase policy</a>.</li>
+  <li><strong>Fly.io</strong> — multiplayer matchmaking server (Paris region). <a href="https://fly.io/legal/privacy-policy" target="_blank">Fly.io policy</a>.</li>
+</ul>
+
+<p>We never sell your personal data.</p>
+
+<h2>5. Storage and security</h2>
+<ul>
+  <li>Player ID and auth tokens are stored in the encrypted iOS Keychain / Android Keystore.</li>
+  <li>All communication with our servers uses HTTPS / WSS.</li>
+  <li>Purchase receipts are cryptographically verified against Apple/Google's public certificates.</li>
+  <li>Data is retained as long as your account is active. You can request deletion at any time (see section 7).</li>
+</ul>
+
+<h2>6. Cloud sync (iCloud / Google Play Saved Games)</h2>
+<p>If you use Game Center / Play Games, your profile (name, avatar, statistics, balance) is saved to your own iCloud / Drive App Data space. This data follows you when you switch devices or reinstall the app. We do <strong>not have access</strong> to your Apple/Google cloud storage — only your device and your account can read it.</p>
+
+<h2>7. Your rights (GDPR / CCPA)</h2>
+<p>You have the right to:</p>
+<ul>
+  <li>Access your data stored on our servers</li>
+  <li>Correct inaccurate information</li>
+  <li>Request deletion of your account and associated data</li>
+  <li>Receive a copy of your data in a portable format</li>
+  <li>Withdraw consent for personalized advertising (via iOS / Android Settings)</li>
+  <li>Disable Firebase Analytics (via Settings → Privacy in the app, if available in your version)</li>
+</ul>
+<p>To exercise these rights, write to <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>. We respond within 30 days.</p>
+
+<h2>8. Minors</h2>
+<p>Chkoba is intended for users aged <strong>12 and up</strong> (due to frequent advertising). We do not knowingly collect data from children under 13. If you are a parent and believe your child has provided us with data, contact us immediately.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We may update this policy. The « Effective » date at the top of this page reflects the last revision. Significant changes will be announced in-app or via notification.</p>
+
+<div class="contact">
+  <strong>Contact</strong><br>
+  Aymen Balghouthi — Independent Developer<br>
+  Email: <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>
+</div>
+
+</section>
+
+<!-- ============ ARABIC ============ -->
+<section class="lang-block" id="ar" lang="ar" dir="rtl">
+
+<h1>سياسة الخصوصية</h1>
+<p class="subtitle">سارية المفعول من 29 مايو 2026 · تطبيق Chkoba (iOS و Android)</p>
+
+<div class="note">
+توضح هذه السياسة بصراحة ما يجمعه تطبيق <strong>Chkoba</strong> من بيانات، ولماذا، ومع من يتم مشاركتها. نحن نطبق مبدأ التقليل: لا نجمع إلا ما هو ضروري لعمل اللعبة.
+</div>
+
+<h2>1. من نحن</h2>
+<p>Chkoba تطبيق لعبة ورق من تطوير <strong>أيمن البلغوثي</strong>، مطور مستقل. للتواصل: <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>.</p>
+
+<h2>2. البيانات التي نجمعها</h2>
+
+<h3>المعرفات المجهولة</h3>
+<ul>
+  <li><strong>معرف اللاعب</strong> (UUID يتم إنشاؤه محليًا وحفظه في Keychain على iOS / Keystore على Android) — يُستخدم للتعرف عليك بين الجلسات وربط رصيد عملاتك وسجل مبارياتك وتصنيف ELO.</li>
+  <li><strong>معرف الإعلانات (IDFA / GAID)</strong> — فقط إذا وافقت عبر نافذة App Tracking Transparency (iOS) أو موافقة Android. يستخدمه Google AdMob لعرض إعلانات مخصصة.</li>
+  <li><strong>معرف Game Center / Play Games</strong> — إذا سجلت الدخول إلى Game Center (iOS) أو Google Play Games Services (Android)، نخزن معرف اللاعب الخاص بهم لمزامنة ملفك الشخصي عبر الأجهزة.</li>
+  <li><strong>رمز إشعارات الدفع (FCM)</strong> — لإرسال تذكيرات (المكافأة اليومية متاحة، التحدي قيد التنفيذ).</li>
+</ul>
+
+<h3>ملف اللاعب</h3>
+<ul>
+  <li>اسم مستعار مخصص، رمز تعبيري للصورة الرمزية، اللون</li>
+  <li>صورة ملف Game Center (اختياري عند تسجيل الدخول)</li>
+</ul>
+
+<h3>بيانات اللعب</h3>
+<ul>
+  <li>إحصائيات المباريات (المباريات الملعوبة/المربوحة، شكوبات، ELO)</li>
+  <li>رصيد العملات الافتراضية وسجل المكافآت</li>
+  <li>سلسلة الدخول اليومية</li>
+  <li>مستوى التقدم والتحديات اليومية</li>
+  <li>سجل المباريات الأخيرة محليًا</li>
+</ul>
+
+<h3>عمليات الشراء داخل التطبيق</h3>
+<ul>
+  <li>معاملات StoreKit 2 (iOS) / Google Play Billing (Android) مع معرف المعاملة وإيصال Apple/Google المشفر. نتحقق من التوقيع على الخادم لمنع الاحتيال.</li>
+  <li>رقم بطاقتك الائتمانية <strong>غير مرئي أبدًا</strong> للتطبيق — يبقى لدى Apple / Google.</li>
+</ul>
+
+<h3>تحليلات مجهولة الهوية</h3>
+<ul>
+  <li>أحداث اللعب (التشغيل، نهاية المباراة، الشراء، فتح الشاشة) عبر <strong>Firebase Analytics</strong> و <strong>Firebase Crashlytics</strong></li>
+  <li>تقارير الأعطال مع سياق تقني (طراز الجهاز، إصدار نظام التشغيل)</li>
+  <li>رمز البلد (يُستنتج من Locale أو من IP الخادم وقت الطلب، لا نخزن IP الدقيق أبدًا)</li>
+</ul>
+
+<h3>الإعلانات</h3>
+<p>يعرض التطبيق إعلانات عبر <strong>Google AdMob</strong>: شريط دائم، إعلانات بينية بين المباريات، إعلانات مكافأة (اختيارية)، وإعلانات بدء التشغيل (App Open). يمكنك إلغاء الإعلانات عبر شراء «إزالة الإعلانات» داخل التطبيق أو الاشتراك VIP.</p>
+
+<h2>3. كيف نستخدم بياناتك</h2>
+<table>
+  <thead><tr><th>الغرض</th><th>البيانات المستخدمة</th></tr></thead>
+  <tbody>
+    <tr><td>تشغيل اللعبة</td><td>معرف اللاعب، الملف الشخصي، الإحصائيات، الرصيد</td></tr>
+    <tr><td>مطابقة اللاعبين متعدد اللاعبين</td><td>الاسم المستعار، معرف اللاعب، ELO</td></tr>
+    <tr><td>المزامنة عبر الأجهزة</td><td>معرفات iCloud / Game Center / Play Games</td></tr>
+    <tr><td>عمليات الشراء داخل التطبيق</td><td>إيصالات المعاملات</td></tr>
+    <tr><td>كشف الاحتيال</td><td>توقيع الإيصال المشفر</td></tr>
+    <tr><td>التحليلات وتحسين المنتج</td><td>أحداث Firebase مجهولة الهوية</td></tr>
+    <tr><td>عرض الإعلانات</td><td>معرف الإعلانات (IDFA / GAID)</td></tr>
+    <tr><td>إشعارات الدفع</td><td>رمز FCM</td></tr>
+  </tbody>
+</table>
+
+<h2>4. الأطراف الثالثة التي نشاركها معها</h2>
+<ul>
+  <li><strong>Apple Inc.</strong> — StoreKit، iCloud Key-Value Storage، Game Center Saved Games، Sign in with Apple. تخضع <a href="https://www.apple.com/legal/privacy/" target="_blank">لسياسة Apple</a>.</li>
+  <li><strong>Google LLC</strong> — Firebase Analytics، Firebase Crashlytics، Firebase Cloud Messaging (FCM)، Google AdMob، Google Play Games Services (Android)، Google Play Billing (Android). تخضع <a href="https://policies.google.com/privacy" target="_blank">لسياسة Google</a>.</li>
+  <li><strong>Supabase</strong> — قاعدة بيانات PostgreSQL مستضافة في أوروبا للترتيب والإحصائيات المجمعة ومزامنة معاملات الشراء. <a href="https://supabase.com/privacy" target="_blank">سياسة Supabase</a>.</li>
+  <li><strong>Fly.io</strong> — خادم مطابقة اللاعبين متعدد اللاعبين (منطقة باريس). <a href="https://fly.io/legal/privacy-policy" target="_blank">سياسة Fly.io</a>.</li>
+</ul>
+
+<p>نحن لا نبيع بياناتك الشخصية أبدًا.</p>
+
+<h2>5. التخزين والأمان</h2>
+<ul>
+  <li>معرف اللاعب وعلامات المصادقة محفوظة في Keychain (iOS) / Keystore (Android) المشفر.</li>
+  <li>جميع الاتصالات مع خوادمنا تستخدم HTTPS / WSS.</li>
+  <li>يتم التحقق من إيصالات الشراء بطريقة مشفرة مقابل الشهادات العامة من Apple/Google.</li>
+  <li>تظل البيانات محفوظة طالما حسابك نشط. يمكنك طلب حذفها في أي وقت (انظر القسم 7).</li>
+</ul>
+
+<h2>6. المزامنة السحابية (iCloud / Google Play Saved Games)</h2>
+<p>إذا كنت تستخدم Game Center / Play Games، يتم حفظ ملفك الشخصي (الاسم، الصورة الرمزية، الإحصائيات، الرصيد) في مساحة iCloud / Drive App Data الخاصة بك. تتبعك هذه البيانات عند تغيير الأجهزة أو إعادة تثبيت التطبيق. نحن <strong>لا نملك الوصول</strong> إلى تخزينك السحابي على Apple/Google — فقط جهازك وحسابك يستطيعان قراءته.</p>
+
+<h2>7. حقوقك (GDPR / CCPA)</h2>
+<p>لديك الحق في:</p>
+<ul>
+  <li>الوصول إلى بياناتك المخزنة على خوادمنا</li>
+  <li>تصحيح المعلومات غير الدقيقة</li>
+  <li>طلب حذف حسابك والبيانات المرتبطة به</li>
+  <li>الحصول على نسخة من بياناتك بتنسيق قابل للنقل</li>
+  <li>سحب موافقتك على الإعلانات المخصصة (عبر إعدادات iOS / Android)</li>
+  <li>تعطيل Firebase Analytics (عبر الإعدادات → الخصوصية في التطبيق، إذا كان الخيار متاحًا في إصدارك)</li>
+</ul>
+<p>لممارسة هذه الحقوق، اكتب إلى <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>. سنرد خلال 30 يومًا.</p>
+
+<h2>8. القاصرون</h2>
+<p>Chkoba موجه للمستخدمين من سن <strong>12 عامًا وما فوق</strong> (بسبب وجود إعلانات متكررة). لا نجمع عمدًا بيانات من أطفال دون 13 عامًا. إذا كنت ولي أمر وتعتقد أن طفلك قدم لنا بيانات، اتصل بنا فورًا.</p>
+
+<h2>9. تعديلات على هذه السياسة</h2>
+<p>قد نقوم بتحديث هذه السياسة. يعكس تاريخ «سارية المفعول من» في أعلى هذه الصفحة آخر مراجعة. سيتم الإعلان عن التغييرات الهامة داخل التطبيق أو عبر إشعار.</p>
+
+<div class="contact">
+  <strong>للتواصل</strong><br>
+  أيمن البلغوثي — مطور مستقل<br>
+  البريد الإلكتروني: <a href="mailto:aymen.balgo@gmail.com">aymen.balgo@gmail.com</a>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+  &copy; 2026 Aymen Balghouthi · <a href="index.html">Home</a>
+</footer>
+
+</body>
+</html>
